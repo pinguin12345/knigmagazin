@@ -12,6 +12,7 @@ namespace Shoes
         public JournalForm(SqlConnection conn)
         {
             InitializeComponent();
+            AppIcon.Apply(this);
             sqlConnection = conn;
         }
 

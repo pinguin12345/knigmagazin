@@ -23,6 +23,7 @@ namespace Shoes
         public GuestForm(SqlConnection conn, string username, string role)
         {
             InitializeComponent();
+            AppIcon.Apply(this);
             sqlConnection = conn;
             this.role = role;
             labelWelcome.Text = "Добро пожаловать, " + username;
@@ -50,6 +51,7 @@ namespace Shoes
             buttonUndo.Visible = (role == "Администратор");
             buttonRedo.Visible = (role == "Администратор");
             buttonJournal.Visible = (role == "Администратор");
+            buttonSystem.Visible = (role == "Администратор");
         }
 
         private void UpdateHistoryButtons()
@@ -268,6 +270,16 @@ namespace Shoes
             {
                 reports.ShowDialog();
             }
+        }
+
+        private void buttonSystem_Click(object sender, EventArgs e)
+        {
+            Hide();
+            using (var systemForm = new SystemForm())
+            {
+                systemForm.ShowDialog();
+            }
+            Show();
         }
     }
 }

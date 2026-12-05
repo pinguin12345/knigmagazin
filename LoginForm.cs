@@ -26,6 +26,7 @@ namespace Shoes
         public LoginForm()
         {
             InitializeComponent();
+            AppIcon.Apply(this);
         }
 
         private void LoginForm_Load(object sender, EventArgs e)
@@ -138,6 +139,11 @@ namespace Shoes
         {
             textBoxLogin.Enabled = !checkBoxGuest.Checked;
             textBoxPassword.Enabled = !checkBoxGuest.Checked;
+        }
+
+        private void labelLogin_Click(object sender, EventArgs e)
+        {
+
         }
     }
 }

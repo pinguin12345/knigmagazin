@@ -17,6 +17,7 @@ namespace Shoes
         public ReportForm(SqlConnection conn)
         {
             InitializeComponent();
+            AppIcon.Apply(this);
             sqlConnection = conn;
         }
 

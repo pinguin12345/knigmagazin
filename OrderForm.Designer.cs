@@ -52,7 +52,7 @@
             this.Controls.Add(this.buttonBack);
             this.Controls.Add(this.flowLayoutPanelOrders);
             this.Name = "OrderForm";
-            this.Text = "Заказы";
+            this.Text = "Книжный магазин — Заказы";
             this.Load += new System.EventHandler(this.OrderForm_Load);
             this.ResumeLayout(false);
         }

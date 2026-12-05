@@ -139,7 +139,7 @@
             this.Controls.Add(this.labelFrom);
             this.Controls.Add(this.comboBoxReport);
             this.Name = "ReportForm";
-            this.Text = "Отчёты и выгрузки";
+            this.Text = "Книжный магазин — Отчёты и выгрузки";
             this.Load += new System.EventHandler(this.ReportForm_Load);
             this.ResumeLayout(false);
             this.PerformLayout();

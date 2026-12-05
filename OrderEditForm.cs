@@ -14,12 +14,13 @@ namespace Shoes
         public OrderEditForm(SqlConnection conn, string orderId)
         {
             InitializeComponent();
+            AppIcon.Apply(this);
             sqlConnection = conn;
             editOrderId = orderId;
             LoadComboBoxes();
             if (string.IsNullOrEmpty(editOrderId))
             {
-                Text = "Добавление заказа";
+                Text = "Книжный магазин — Добавление заказа";
                 buttonDelete.Visible = false;
                 using (var cmd = new SqlCommand("SELECT ISNULL(MAX(Code), 100) + 1 FROM Orders", sqlConnection))
                 {
@@ -28,7 +29,7 @@ namespace Shoes
             }
             else
             {
-                Text = "Редактирование заказа";
+                Text = "Книжный магазин — Редактирование заказа";
                 buttonDelete.Visible = true;
                 LoadOrderData();
             }

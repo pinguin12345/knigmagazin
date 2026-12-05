@@ -123,7 +123,7 @@
             this.Controls.Add(this.comboBoxOperation);
             this.Controls.Add(this.comboBoxUser);
             this.Name = "JournalForm";
-            this.Text = "Журнал действий";
+            this.Text = "Книжный магазин — Журнал действий";
             this.Load += new System.EventHandler(this.JournalForm_Load);
             this.ResumeLayout(false);
             this.PerformLayout();

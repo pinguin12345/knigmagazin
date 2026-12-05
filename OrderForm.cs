@@ -19,6 +19,7 @@ namespace Shoes
         public OrderForm(SqlConnection conn, string role)
         {
             InitializeComponent();
+            AppIcon.Apply(this);
             sqlConnection = conn;
             this.role = role;
             buttonAddOrder.Visible = (role == "Администратор");

@@ -23,20 +23,21 @@ namespace Shoes
         public ProductEditForm(SqlConnection conn, string id)
         {
             InitializeComponent();
+            AppIcon.Apply(this);
             sqlConnection = conn;
             editProductId = id;
             LoadComboBoxes();
 
             if (string.IsNullOrEmpty(editProductId))
             {
-                Text = "Добавление товара";
+                Text = "Книжный магазин — Добавление позиции";
                 labelId.Visible = false;
                 buttonDelete.Visible = false;
                 SetDefaultImage();
             }
             else
             {
-                Text = "Изменение товара";
+                Text = "Книжный магазин — Редактирование позиции";
                 labelId.Visible = true;
                 labelId.Text = editProductId;
                 buttonDelete.Visible = true;
