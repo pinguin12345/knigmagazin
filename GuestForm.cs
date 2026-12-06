@@ -48,6 +48,7 @@ namespace Shoes
             buttonAddProduct.Visible = (role == "Администратор");
             buttonOrders.Visible = (role == "Менеджер" || role == "Администратор");
             buttonReports.Visible = (role == "Менеджер" || role == "Администратор");
+            buttonRating.Visible = (role == "Менеджер" || role == "Администратор");
             buttonUndo.Visible = (role == "Администратор");
             buttonRedo.Visible = (role == "Администратор");
             buttonJournal.Visible = (role == "Администратор");
@@ -269,6 +270,14 @@ namespace Shoes
             using (var reports = new ReportForm(sqlConnection))
             {
                 reports.ShowDialog();
+            }
+        }
+
+        private void buttonRating_Click(object sender, EventArgs e)
+        {
+            using (var rating = new RatingForm(sqlConnection))
+            {
+                rating.ShowDialog();
             }
         }
 

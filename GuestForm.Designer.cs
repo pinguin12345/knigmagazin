@@ -15,6 +15,7 @@
         private System.Windows.Forms.Button buttonRedo;
         private System.Windows.Forms.Button buttonJournal;
         private System.Windows.Forms.Button buttonReports;
+        private System.Windows.Forms.Button buttonRating;
         private System.Windows.Forms.Button buttonSystem;
 
         protected override void Dispose(bool disposing)
@@ -37,6 +38,7 @@
             this.buttonRedo = new System.Windows.Forms.Button();
             this.buttonJournal = new System.Windows.Forms.Button();
             this.buttonReports = new System.Windows.Forms.Button();
+            this.buttonRating = new System.Windows.Forms.Button();
             this.buttonSystem = new System.Windows.Forms.Button();
             this.SuspendLayout();
             // 
@@ -124,10 +126,10 @@
             // buttonOrders
             // 
             this.buttonOrders.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.2F, System.Drawing.FontStyle.Bold);
-            this.buttonOrders.Location = new System.Drawing.Point(206, 628);
+            this.buttonOrders.Location = new System.Drawing.Point(191, 628);
             this.buttonOrders.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.buttonOrders.Name = "buttonOrders";
-            this.buttonOrders.Size = new System.Drawing.Size(133, 35);
+            this.buttonOrders.Size = new System.Drawing.Size(110, 35);
             this.buttonOrders.TabIndex = 8;
             this.buttonOrders.Text = "Заказы";
             this.buttonOrders.UseVisualStyleBackColor = true;
@@ -136,10 +138,10 @@
             // buttonUndo
             // 
             this.buttonUndo.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.2F, System.Drawing.FontStyle.Bold);
-            this.buttonUndo.Location = new System.Drawing.Point(360, 628);
+            this.buttonUndo.Location = new System.Drawing.Point(309, 628);
             this.buttonUndo.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.buttonUndo.Name = "buttonUndo";
-            this.buttonUndo.Size = new System.Drawing.Size(120, 35);
+            this.buttonUndo.Size = new System.Drawing.Size(100, 35);
             this.buttonUndo.TabIndex = 9;
             this.buttonUndo.Text = "Отменить";
             this.buttonUndo.UseVisualStyleBackColor = true;
@@ -148,10 +150,10 @@
             // buttonRedo
             // 
             this.buttonRedo.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.2F, System.Drawing.FontStyle.Bold);
-            this.buttonRedo.Location = new System.Drawing.Point(488, 628);
+            this.buttonRedo.Location = new System.Drawing.Point(417, 628);
             this.buttonRedo.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.buttonRedo.Name = "buttonRedo";
-            this.buttonRedo.Size = new System.Drawing.Size(120, 35);
+            this.buttonRedo.Size = new System.Drawing.Size(100, 35);
             this.buttonRedo.TabIndex = 10;
             this.buttonRedo.Text = "Повторить";
             this.buttonRedo.UseVisualStyleBackColor = true;
@@ -160,10 +162,10 @@
             // buttonJournal
             // 
             this.buttonJournal.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.2F, System.Drawing.FontStyle.Bold);
-            this.buttonJournal.Location = new System.Drawing.Point(615, 628);
+            this.buttonJournal.Location = new System.Drawing.Point(525, 628);
             this.buttonJournal.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.buttonJournal.Name = "buttonJournal";
-            this.buttonJournal.Size = new System.Drawing.Size(120, 35);
+            this.buttonJournal.Size = new System.Drawing.Size(100, 35);
             this.buttonJournal.TabIndex = 11;
             this.buttonJournal.Text = "Журнал";
             this.buttonJournal.UseVisualStyleBackColor = true;
@@ -172,23 +174,35 @@
             // buttonReports
             // 
             this.buttonReports.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.2F, System.Drawing.FontStyle.Bold);
-            this.buttonReports.Location = new System.Drawing.Point(742, 628);
+            this.buttonReports.Location = new System.Drawing.Point(633, 628);
             this.buttonReports.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.buttonReports.Name = "buttonReports";
-            this.buttonReports.Size = new System.Drawing.Size(120, 35);
+            this.buttonReports.Size = new System.Drawing.Size(100, 35);
             this.buttonReports.TabIndex = 12;
             this.buttonReports.Text = "Отчёты";
             this.buttonReports.UseVisualStyleBackColor = true;
             this.buttonReports.Click += new System.EventHandler(this.buttonReports_Click);
             // 
+            // buttonRating
+            // 
+            this.buttonRating.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.2F, System.Drawing.FontStyle.Bold);
+            this.buttonRating.Location = new System.Drawing.Point(741, 628);
+            this.buttonRating.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.buttonRating.Name = "buttonRating";
+            this.buttonRating.Size = new System.Drawing.Size(100, 35);
+            this.buttonRating.TabIndex = 13;
+            this.buttonRating.Text = "Рейтинг";
+            this.buttonRating.UseVisualStyleBackColor = true;
+            this.buttonRating.Click += new System.EventHandler(this.buttonRating_Click);
+            // 
             // buttonSystem
             // 
             this.buttonSystem.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.2F, System.Drawing.FontStyle.Bold);
-            this.buttonSystem.Location = new System.Drawing.Point(870, 628);
+            this.buttonSystem.Location = new System.Drawing.Point(849, 628);
             this.buttonSystem.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.buttonSystem.Name = "buttonSystem";
-            this.buttonSystem.Size = new System.Drawing.Size(120, 35);
-            this.buttonSystem.TabIndex = 13;
+            this.buttonSystem.Size = new System.Drawing.Size(140, 35);
+            this.buttonSystem.TabIndex = 14;
             this.buttonSystem.Text = "Системный модуль";
             this.buttonSystem.UseVisualStyleBackColor = true;
             this.buttonSystem.Click += new System.EventHandler(this.buttonSystem_Click);
@@ -199,6 +213,7 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(1036, 693);
             this.Controls.Add(this.buttonSystem);
+            this.Controls.Add(this.buttonRating);
             this.Controls.Add(this.buttonReports);
             this.Controls.Add(this.buttonJournal);
             this.Controls.Add(this.buttonRedo);
